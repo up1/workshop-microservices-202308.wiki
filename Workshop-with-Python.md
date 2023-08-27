@@ -43,4 +43,12 @@ Testing API
 * http://localhost:8000
 * http://localhost:8000/chain
 
+## Distributed Tracing 
+* OpenTelemetry
+* Jaeger
+
+Go to jeager UI
+* http://localhost:16686/
+
+
 
