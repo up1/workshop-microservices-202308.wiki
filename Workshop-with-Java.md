@@ -8,7 +8,7 @@
 $mvnw clean package
 ```
 
-## 2. Build and run with Docker
+## 2. Build and run with Docker compose
 
 Dockerfile
 ```
@@ -16,6 +16,16 @@ FROM tomcat:10.1.13-jre17-temurin-jammy
 WORKDIR /app
 COPY ./target/*.war /usr/local/tomcat/webapps/demo.war
 EXPOSE 8080
+```
+
+docker-compose.yml
+```
+version: "3"
+services:
+  java:
+    build: ./api_java
+    ports:
+      - 8080:8080
 ```
 
 Build image
