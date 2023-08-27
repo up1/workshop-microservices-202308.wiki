@@ -17,3 +17,18 @@ WORKDIR /app
 COPY ./target/*.war /usr/local/tomcat/webapps/demo.war
 EXPOSE 8080
 ```
+
+Build image
+```
+$docker compose build java
+```
+
+Create container
+```
+$docker compose up -d java
+
+$docker compose ps
+$docker compose logs --follow
+```
+
+
