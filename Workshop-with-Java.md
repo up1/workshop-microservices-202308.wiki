@@ -41,4 +41,7 @@ $docker compose ps
 $docker compose logs --follow
 ```
 
+Testing API
+* http://localhost:8080/demo/hi
+
 
