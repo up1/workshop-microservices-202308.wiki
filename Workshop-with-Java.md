@@ -3,7 +3,7 @@
   * Apache Maven
   * Deploy WAR file to Apache Tomcat
 
-## 1. Build
+## 1. Build WAR file
 ```
 $mvnw clean package
 ```
