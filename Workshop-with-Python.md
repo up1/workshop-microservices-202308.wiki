@@ -44,8 +44,8 @@ Testing API
 * http://localhost:8000/chain
 
 ## Distributed Tracing 
-* OpenTelemetry
-* Jaeger
+* [OpenTelemetry](https://opentelemetry.io/)
+* [Jaeger](https://www.jaegertracing.io/)
 
 Build
 ```
