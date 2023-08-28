@@ -50,3 +50,25 @@ $docker compose logs --follow
 Access to Web UI
 * http://localhost:8500
 
+
+## Monitoring Uptime of service with [Kuma](https://github.com/louislam/uptime-kuma)
+
+docker-compose.yml
+```
+version: "3"
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    ports:
+      - 127.0.0.1:3001:3001
+    volumes:
+      - ./kuma_data:/app/data
+```
+
+Run
+```
+$docker compose up uptime-kuma
+```
+
+Access to Web UI
+* http://localhost:3001
