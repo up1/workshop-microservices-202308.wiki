@@ -54,21 +54,6 @@ $docker compose -f docker-compose-python.yml build
 
 Create containers
 ```
-$docker compose -f docker-compose-python.yml up -d cassandra
-$docker compose -f docker-compose-python.yml ps
-
-$docker compose -f docker-compose-python.yml up -d cassandra-schema
-$docker compose -f docker-compose-python.yml ps
-
-$docker compose -f docker-compose-python.yml up -d jaeger-collector
-$docker compose -f docker-compose-python.yml ps
-
-$docker compose -f docker-compose-python.yml up -d otel-collector
-$docker compose -f docker-compose-python.yml ps
-
-$docker compose -f docker-compose-python.yml up -d  jaeger-query
-$docker compose -f docker-compose-python.yml ps
-
 $docker compose -f docker-compose-python.yml up -d
 $docker compose -f docker-compose-python.yml ps
 ```
